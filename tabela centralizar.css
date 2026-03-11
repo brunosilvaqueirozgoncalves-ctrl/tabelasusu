@@ -1,0 +1,59 @@
+.table{
+    padding: 0px;
+}
+body{
+    background-color: white;
+}
+table{
+    margin: auto;
+}
+tr{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+.borda{
+    border-style: solid;
+    border-radius: 3px;
+}
+.verde{
+    background-color: #b3d76a;
+}
+.ciano{
+    background-color: #a7dff3;
+}
+.verdeagua {
+    background-color: #66c4bc;
+}
+.laranja {
+    background-color: #f5c95e;
+}
+.vermelho {
+    background-color: #f2b0b0;
+}
+.azulcinza{
+    background-color: #a2c6d2;
+}
+.azulporno{
+    background-color: #97d7e1;
+}
+.azulescuro{
+    background-color: #67afde;
+}
+.amarelo {
+    background-color: #efe55b;
+}
+.roxo {
+    background-color: #e2bdd8;
+}
+td{
+   
+    height: 2%;
+    width: 1%;
+    transition: transform 0.3s ease;
+}
+td:hover {
+    transform: scale(1.1);
+}
+div{
+    padding: 0;
+}
